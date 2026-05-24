@@ -1,0 +1,18 @@
+# Документация и конспекты
+*.md
+notes/
+
+# Файлы базы данных студентов (создаются при тестах)
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
